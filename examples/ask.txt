@@ -1,0 +1,6 @@
+FACTS:
+- The weekly report job ran at 09:00 and exited with code 0.
+- The job's log ends with: "uploaded 0 of 12 files".
+
+DRAFT:
+The weekly report has been published. All 12 files are up.

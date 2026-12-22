@@ -1,0 +1,7 @@
+FACTS:
+- The weekly report job ran at 09:00 and exited with code 0.
+- The job's log ends with: "uploaded 12 of 12 files".
+- The report page returns HTTP 200 and lists all 12 files.
+
+DRAFT:
+The weekly report has been published. All 12 files are up.
