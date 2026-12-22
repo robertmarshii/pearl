@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Pearl, please cite the paper below."
+title: "Pearl"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/robertmarshii/pearl"
+authors:
+  - given-names: Robert
+    family-names: Marsh
+    name-suffix: II
+    affiliation: "Independent Researcher, United Kingdom"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Pearl: Selective Non-Directive Reflection in an Autonomous AI Agent"
+  authors:
+    - given-names: Robert
+      family-names: Marsh
+      name-suffix: II
+      affiliation: "Independent Researcher, United Kingdom"
+  date-published: 2026-12-22
+  notes: "Manuscript v6.2, submitted to Preprints.org. DOI to be added once public."
+  url: "https://github.com/robertmarshii/pearl/blob/main/paper/Pearl-v6.2.pdf"
