@@ -19,5 +19,6 @@ preferred-citation:
       name-suffix: II
       affiliation: "Independent Researcher, United Kingdom"
   date-published: 2026-12-22
-  notes: "Manuscript v6.2, submitted to Preprints.org. DOI to be added once public."
-  url: "https://github.com/robertmarshii/pearl/blob/main/paper/Pearl-v6.2.pdf"
+  doi: "10.5281/zenodo.25696587"
+  url: "https://doi.org/10.5281/zenodo.25696587"
+  notes: "Zenodo preprint, version 6.2."

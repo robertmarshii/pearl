@@ -1,6 +1,10 @@
 # Pearl
 
-**[Read the research paper (PDF)](paper/Pearl-v6.2.pdf)**: *Pearl: Selective Non-Directive Reflection in an Autonomous AI Agent* (manuscript v6.2, submitted to Preprints.org; DOI to follow). To cite it, see [CITATION.cff](CITATION.cff).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25696587.svg)](https://doi.org/10.5281/zenodo.25696587)
+
+**Paper** — [Pearl: Selective Non-Directive Reflection in an Autonomous AI Agent](https://doi.org/10.5281/zenodo.25696587)
+
+Robert Marsh II (2026). Zenodo preprint, version 6.2. [Read the PDF](paper/Pearl-v6.2.pdf) · [Citation](CITATION.cff)
 
 Pearl is a small inner-voice model for AI agents. Before an agent sends a message or takes an action, it shows Pearl two things: the FACTS it has and the DRAFT it is about to send. Pearl answers with one short question about the draft's weakest step, or with the single word SILENT when the facts already settle it.
 
